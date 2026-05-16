@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&display=swap');
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #6366f1; /* Indigo 500 */
+  --color-secondary: #f97316; /* Orange 500 */
+  --color-accent: #14b8a6; /* Teal 500 */
+  --color-royal: #8b5cf6; /* Purple 500 */
+  
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: "Vazirmatn", sans-serif;
+    @apply h-full;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-900 h-full overflow-hidden;
+  }
+  
+  #root {
+    @apply h-full;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.card-sleek {
+  @apply bg-white rounded-3xl border border-slate-200 shadow-sm transition-all hover:shadow-md;
+}
+
+.gradient-primary {
+  @apply bg-linear-to-tr from-primary to-royal;
+}

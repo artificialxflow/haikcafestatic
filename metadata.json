@@ -1,0 +1,8 @@
+{
+  "name": "Haik Café | کافه هایک",
+  "description": "پلتفرم هوشمند وفاداری و مدیریت کافه هایک با تمرکز بر تجربه کاربری مدرن و سیستم تخفیف اختصاصی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
